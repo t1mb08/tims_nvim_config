@@ -22,3 +22,7 @@ vim.opt.cindent = true                                  -- Better indentation fo
 
 -- Open floating window with custom width and enable text wrapping
 vim.keymap.set("n", "<Leader>d", ":lua vim.diagnostic.open_float(0, {scope='line', width=100, wrap=true})<CR>")
+
+vim.wo.foldmethod = 'expr'
+vim.wo.foldexpr = 'v:lua.vim.treesitter.foldexpr()'
+vim.opt.foldlevelstart = 99
